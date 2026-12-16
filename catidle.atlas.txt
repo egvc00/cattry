@@ -1,0 +1,11 @@
+cat.png
+size:384,512
+filter:Linear,Linear
+pma:true
+Layer 2
+bounds:2,2,216,229
+Layer 4
+bounds:220,60,171,161
+rotate:90
+Layer 9
+bounds:2,233,318,276
